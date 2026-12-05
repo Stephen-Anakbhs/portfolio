@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-view="content">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <script>
+      // Every page is the main site's "content" view; the page restores its own scroll position (src/App.tsx).
+      // With JavaScript the page waits for its scene (kit/content/scenes.ts) before it shows, as the main site does;
+      // without it, or if the script never arrives, the prerendered page shows on the Cold Stone scene.
+      document.documentElement.classList.add("js");
+      history.scrollRestoration = "manual";
+      // The first visit starts from the main site's current look settings; kit/lib/siteLook.ts refreshes them.
+      try { if (!localStorage.getItem("rg-look")) localStorage.setItem("rg-look", JSON.stringify({"look":"none","calm":100,"scenes":{"stone":{"look":"calm","calm":50,"clarity":65,"transparency":100},"glacier":{"look":"sheets","calm":100,"clarity":80,"transparency":70},"dune":{"look":"calm","calm":100,"clarity":50,"transparency":60},"silver-crystal":{"look":"sheets","calm":100,"clarity":50,"transparency":60},"night-sea":{"look":"sheets","calm":100,"clarity":90,"transparency":65},"silk":{"look":"calm","calm":75,"clarity":50,"transparency":60},"labradorite":{"look":"sheets","calm":100,"clarity":100,"transparency":60}}})); } catch (error) {}
+    </script>
+    <style>html{background:#d2d4d4}html.js:not([data-scene]) #root{visibility:hidden;animation:0s linear 2.5s forwards rg-reveal}@keyframes rg-reveal{to{visibility:visible}}</style>
+    <title>Page not found — Renjun Gao</title>
+    <meta name="description" content="This page does not exist." />
+    <link rel="canonical" href="https://portfolio.renjun.one/404.html" />
+    <meta property="og:title" content="Page not found — Renjun Gao" />
+    <meta property="og:description" content="This page does not exist." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Renjun Gao" />
+    <meta property="og:url" content="https://portfolio.renjun.one/404.html" />
+    <meta property="og:image" content="https://portfolio.renjun.one/media/renjun-gao.png?v=logo6" />
+    <meta name="robots" content="noindex" data-route="" />
+    
+    <!-- The main site's icon links (favicon.ico stays in the folder for tools that ask for it by name). -->
+    <link rel="icon" href="/favicon-32.png?v=logo6" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon-192.png?v=logo6" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/favicon-192.png?v=logo6" />
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="/assets/index-bujTHdZW.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-LRixI7b0.css">
+  </head>
+  <body>
+    <div id="root"><link rel="preload" as="image" href="/media/brand-logo.webp"/><div class="site-shell"><a class="skip-link" href="#main-content" data-liquid-ignore="">Skip to content</a><div class="site-backdrop" data-static="" aria-hidden="true"></div><header class="site-header" data-tone="light" data-liquid-ignore="" aria-label="Primary navigation"><a class="brand portfolio-brand" aria-label="Renjun Gao, design portfolio: home" href="/" data-discover="true"><img class="brand-logo" src="/media/brand-logo.webp" alt="" width="84" height="84"/><span class="brand-name">Renjun Gao</span></a><div id="site-navigation" class="nav-reveal"><div class="liquid-surface header-navigation" data-tone="light" data-material="navigation" data-glass-type="navigation" data-glass-enabled="true" data-glass-over-light="false" data-glass-static="" style="--glass-blur:0.5px;--glass-saturation:105%;--glass-ink:#202428;--glass-fill:rgba(255, 255, 255, 0.055);--glass-hover:rgba(255, 255, 255, 0.1);--glass-highlight-opacity:0.3;--glass-shadow:0 2px 8px rgba(18, 20, 24, 0.06);--glass-radius:26px;--glass-padding:0px;border-radius:26px"><div class="relative liquid-engine"><div class="glass" style="border-radius:26px;position:relative;display:inline-flex;align-items:center;padding:0px;overflow:hidden"><span class="glass__warp" style="position:absolute;inset:0"></span><div style="position:relative;z-index:1"><nav class="nav-links" aria-label="Sections"><a href="/"><span class="nav-label">Home</span></a><a href="/#projects"><span class="nav-label">Projects</span></a><a href="https://renjun.one/"><span class="nav-label">About</span></a></nav></div></div></div></div></div><div class="liquid-surface header-toggle" data-tone="light" data-material="navigation" data-glass-type="toggle" data-glass-enabled="true" data-glass-over-light="false" data-glass-static="" style="--glass-blur:0.5px;--glass-saturation:105%;--glass-ink:#202428;--glass-fill:rgba(255, 255, 255, 0.055);--glass-hover:rgba(255, 255, 255, 0.1);--glass-highlight-opacity:0.3;--glass-shadow:0 2px 8px rgba(18, 20, 24, 0.06);--glass-radius:26px;--glass-padding:0px;border-radius:26px"><div class="relative liquid-engine"><div class="glass" style="border-radius:26px;position:relative;display:inline-flex;align-items:center;padding:0px;overflow:hidden"><span class="glass__warp" style="position:absolute;inset:0"></span><div style="position:relative;z-index:1"><button class="glass-action glass-icon" type="button" aria-controls="site-navigation" aria-expanded="true" aria-label="Collapse menu" title="Collapse menu"><span class="menu-glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu menu-glyph-open" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x menu-glyph-close" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span></button></div></div></div></div></header><main class="subpage prose-page" id="main-content" tabindex="-1"><p class="kicker">404</p><h1>Page not found.</h1><a class="text-link" href="/" data-discover="true">Return to the portfolio</a></main><footer class="site-footer"><span>Renjun Gao © <!-- -->2026<!-- -->. All rights reserved.</span></footer><div class="page-veil" aria-hidden="true"></div></div></div>
+  </body>
+</html>
