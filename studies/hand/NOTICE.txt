@@ -1,0 +1,10 @@
+Brick But Agile
+Mechanism design, model and motion studies by Renjun Gao.
+
+The geometry of individual LEGO elements derives from the LDraw Parts Library at LDraw.org.
+LDraw parts are used under the Creative Commons Attribution 2.0 license.
+https://creativecommons.org/licenses/by/2.0/
+The web edition uses the v13 assembly, with small clearance adjustments at mating faces for display. One forearm connector is centered on its mounting grid. The overlapping connector references are drawn once. The detached palm support is shown when the forearm frame is removed. The single-finger viewer has local clearance adjustments inside its three hinge seats. All motion samples come from the five-stud simulation.
+
+The viewer uses Three.js under its MIT license, included in lib/THREE-LICENSE.txt.
+LEGO is a trademark of the LEGO Group. This independent project has no affiliation with the LEGO Group.
