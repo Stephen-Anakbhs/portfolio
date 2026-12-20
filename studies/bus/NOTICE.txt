@@ -1,0 +1,10 @@
+Macau 51A Bus
+Mechanism design, model and drawings by Renjun Gao.
+Individual LEGO elements derive from the LDraw Parts Library at LDraw.org.
+LDraw parts are used under the Creative Commons Attribution 2.0 license.
+https://creativecommons.org/licenses/by/2.0/
+
+I used my August 2022 Studio assembly for the part positions. I seated the rear hinges and set each actuator rod to meet its wheel-side pin. The working view includes the steering bevel and the common rear-drive gear from my April design, shown in violet. The August view omits those two gears. I set the starting tooth phase of the gear trains as complete shafts and show nominal engagement without clutch slip. The sliding guides set the angles of the rigid door frames. Assembly views are sections, with interior grab handles and local trim omitted. I use nominal travel to show how the constraints work.
+
+Three.js is used under the MIT license included in lib/THREE-LICENSE.txt.
+LEGO is a trademark of the LEGO Group. This independent project has no affiliation with the LEGO Group.
