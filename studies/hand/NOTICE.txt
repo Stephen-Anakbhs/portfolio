@@ -2,9 +2,13 @@ Brick But Agile
 Mechanism design, model and motion studies by Renjun Gao.
 
 The geometry of individual LEGO elements derives from the LDraw Parts Library at LDraw.org.
-LDraw parts are used under the Creative Commons Attribution 2.0 license.
+LDraw parts are used under Creative Commons Attribution licenses.
 https://creativecommons.org/licenses/by/2.0/
-The web edition uses the v13 assembly, with small clearance adjustments at mating faces for display. One forearm connector is centered on its mounting grid. The overlapping connector references are drawn once. The detached palm support is shown when the forearm frame is removed. The single-finger viewer has local clearance adjustments inside its three hinge seats. All motion samples come from the five-stud simulation.
+The web edition uses the v13 assembly, with small clearance adjustments at mating faces for display. One forearm connector is centered on its mounting grid. The overlapping connector references are drawn once. The detached palm support is shown when the forearm frame is removed. The single-finger viewer has local clearance adjustments inside its three hinge seats. The single-finger motion samples come from the five-stud simulation.
+
+I based the transmission on my later slip-clutch assembly. I show the gold feedback loop using articulated 3711 links reconstructed from the pin pitch and sprocket spacing. The link count and return-span shape belong to the reconstruction. I set gear phases, seated parts along their own shafts and relieved the web meshes at close-running tooth flanks, link edges and bore surfaces. The shaft locations, gear ratios, pin pitch and fork lever arms are retained. Drive torque, inertia and resistance use relative model values.
+The LDraw part library includes parts under CC BY 4.0 (Philippe Hurbain, 2473a) and CC BY 2.0 (Guy Vivan, 3711 and Michael Heidemann, 76019).
+https://creativecommons.org/licenses/by/4.0/
 
 The viewer uses Three.js under its MIT license, included in lib/THREE-LICENSE.txt.
 LEGO is a trademark of the LEGO Group. This independent project has no affiliation with the LEGO Group.
